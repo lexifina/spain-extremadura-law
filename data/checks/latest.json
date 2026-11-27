@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-26T15:26:43Z",
+ "generated": "2026-11-27T15:18:30Z",
  "latest": {
   "boe-autonomico|spain/extremadura/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {
     "awaiting_text": 0,
@@ -17,19 +17,19 @@
     "repo": 184,
     "source_in_scope": 185
    },
-   "check_id": "es-boe-autonomico-20261126T152454Z",
+   "check_id": "es-boe-autonomico-20261127T151621Z",
    "commits": null,
    "corpus": "spain/extremadura/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-11-26T15:25:25Z",
+   "finished": "2026-11-27T15:16:53Z",
    "flags": [
     {
-     "detail": "4 norms new or updated at the BOE over 7 days ago are not here in that form",
+     "detail": "5 norms new or updated at the BOE over 7 days ago are not here in that form",
      "flag": "publish-lag"
     }
    ],
    "gap": 6,
-   "note": "the BOE's list of 12485 consolidated norms (8860 Estatal, 3625 Autonómico) was read once at 15:15 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261126T151459Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12498 consolidated norms (8873 Estatal, 3625 Autonómico) was read once at 15:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261127T150550Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -44,9 +44,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-26T13:04:42Z",
+   "snapshot": "2026-11-27T13:59:39Z",
    "source": "boe-autonomico",
-   "started": "2026-11-26T15:24:54Z",
+   "started": "2026-11-27T15:16:21Z",
    "unexplained": 0,
    "verify": null
   }
