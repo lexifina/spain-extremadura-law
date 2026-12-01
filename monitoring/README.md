@@ -6,7 +6,7 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Extremadura: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-11-30 15:15 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 21 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 6 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2026-12-01 15:15 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 22 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 6 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
@@ -18,6 +18,14 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 15:14](checks/2026-12.md#es-boe-autonomico-20261201t151442z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 14:14](checks/2026-12.md#es-boe-autonomico-20261201t141442z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 13:14](checks/2026-12.md#es-boe-autonomico-20261201t131451z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 12:15](checks/2026-12.md#es-boe-autonomico-20261201t121500z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 11:15](checks/2026-12.md#es-boe-autonomico-20261201t111534z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 09:14](checks/2026-12.md#es-boe-autonomico-20261201t091453z) | boe-autonomico | 23 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 08:14](checks/2026-12.md#es-boe-autonomico-20261201t081450z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-01 06:31](checks/2026-12.md#es-boe-autonomico-20261201t063126z) | boe-autonomico | 22 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-30 15:14](checks/2026-11.md#es-boe-autonomico-20261130t151441z) | boe-autonomico | 21 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-30 14:09](checks/2026-11.md#es-boe-autonomico-20261130t140959z) | boe-autonomico | 21 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
 | [2026-11-30 13:14](checks/2026-11.md#es-boe-autonomico-20261130t131454z) | boe-autonomico | 21 | 0 | 0 | 0 | 6 (0) | la comprobación falló `publish-lag` | — |
