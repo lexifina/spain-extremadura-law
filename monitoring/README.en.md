@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Extremadura only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-09 19:11 UTC, BOE consolidated legislation, autonomous communities (open data): 23 addresses read; 0 added, 0 changed, 0 removed; the check failed; 9 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-09 20:11 UTC, BOE consolidated legislation, autonomous communities (open data): 23 addresses read; 0 added, 0 changed, 0 removed; the check failed; 9 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
@@ -18,6 +18,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 20:11](checks/2026-12.md#es-boe-autonomico-20261209t201115z) | boe-autonomico | 23 | 0 | 0 | 0 | 9 (0) | the check failed `publish-lag` | — |
 | [2026-12-09 19:10](checks/2026-12.md#es-boe-autonomico-20261209t191032z) | boe-autonomico | 23 | 0 | 0 | 0 | 9 (0) | the check failed `publish-lag` | — |
 | [2026-12-09 18:11](checks/2026-12.md#es-boe-autonomico-20261209t181105z) | boe-autonomico | 23 | 0 | 0 | 0 | 9 (0) | the check failed `publish-lag` | — |
 | [2026-12-09 16:30](checks/2026-12.md#es-boe-autonomico-20261209t163048z) | boe-autonomico | 24 | 0 | 3 | 0 | 9 (0) | the check failed `publish-lag` | — |
