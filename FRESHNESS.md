@@ -8,8 +8,9 @@ Cómo mide global-law lo actualizado que está cada país: [global-law FRESHNESS
 
 ### Legislación consolidada del BOE, comunidades autónomas (datos abiertos) · `spain/extremadura/acts`
 
-- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-11-23 13:59 UTC**.
-- Normas en este repositorio: 184; al día con la fuente: 177; modificadas en la fuente después de la versión de aquí: 7; ya no están en la fuente: 0.
-- Sin publicar: 9 (modificada en la fuente después de la versión de aquí: 7, fuera del alcance de este repositorio: 1, la fuente aún no ha publicado su texto: 1); sin motivo: 0.
+- Última lectura de la fuente oficial con cada norma de este repositorio comprobada frente a ella: **2026-12-29 06:12 UTC**.
+- Normas en este repositorio: 184; al día con la fuente: 178; modificadas en la fuente después de la versión de aquí: 6; ya no están en la fuente: 0.
+- Compared with the source in this read: 1 of the 184 acts held here; the others were not compared in this read (see the check's note).
+- Sin publicar: 8 (modificada en la fuente después de la versión de aquí: 6, fuera del alcance de este repositorio: 1, la fuente aún no ha publicado su texto: 1); sin motivo: 0.
 
 En detalle: [monitoring/](monitoring/README.md). Para programas: [data/checks/latest.json](data/checks/latest.json).
